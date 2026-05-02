@@ -1,0 +1,2075 @@
+{
+  "An Extended RISC-V Microcontroller Core": {
+    "org_title": "An Extended RISC-V Microcontroller Core",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "UETRV PicoCore: An Extended RISC-V Microcontroller Core"
+    ]
+  },
+  "Antrea": {
+    "org_title": "Antrea",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 8,
+    "projects": [
+      "CNCF - Antrea: Ability to install / upgrade Antrea using the CLI (2024 Term 1)",
+      "CNCF - Antrea: Application-Level DNS Caches for FQDN-Based Security Rules (2024 Term 3)",
+      "CNCF - Antrea: Automate dependency updates with Renovate (2025 Term 2)",
+      "CNCF - Antrea: Compare PacketCapture BPF generation vs tcpdump/libpcap (2026 Term 1)",
+      "CNCF - Antrea: East-west connectivity monitoring tool for Pod network (2024 Term 1)",
+      "CNCF - Antrea: Enhance PacketCapture with IPv6 and flexible filters (2025 Term 2)",
+      "CNCF - Antrea: Replace deprecated bincover with golang built-in coverage profiling tool(2024 Term 1)",
+      "CNCF - Antrea: Support L4 protocol filters in PacketCapture API (2025 Term 1)"
+    ]
+  },
+  "Anuket": {
+    "org_title": "Anuket",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "LF Networking - Anuket: Automating Test-tools deployment in Openstack and Kubernetes"
+    ]
+  },
+  "Armada": {
+    "org_title": "Armada",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Armada: Build interfaces around Postgres for Armada"
+    ]
+  },
+  "BiniBFT Implementation": {
+    "org_title": "BiniBFT Implementation",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: BiniBFT Implementation - The Optimized BFT on Fabric"
+    ]
+  },
+  "Buildpacks": {
+    "org_title": "Buildpacks",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Buildpacks: Embed source metadata in OCI image",
+      "CNCF - Buildpacks: Update Builder implementation to 0.1 Builder Spec",
+      "CNCF - Buildpacks: Web Redesign of Feature Comparison"
+    ]
+  },
+  "CNCF": {
+    "org_title": "CNCF",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Sample Project"
+    ]
+  },
+  "CNCF Landscape": {
+    "org_title": "CNCF Landscape",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - CNCF Landscape: UX UI improvement",
+      "CNCF - CNCF Landscape: UX UI improvement II"
+    ]
+  },
+  "CNCF TAG Network": {
+    "org_title": "CNCF TAG Network",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - CNCF TAG Network: Representing Kubernetes ontology in MeshModel"
+    ]
+  },
+  "CRI-O": {
+    "org_title": "CRI-O",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - CRI-O: Add additional log drivers to conmon-rs",
+      "CNCF - CRI-O: CRI stats KEP",
+      "CNCF - CRI-O: Fully Automated CRI-O Releases (2024 Term 1)"
+    ]
+  },
+  "Cartography": {
+    "org_title": "Cartography",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Cartography: Fill in missing AWS resource types for CloudGoat scenarios (2025 Term 2)",
+      "CNCF - Cartography: IAM Whatever You Say IAM \u2013\u00a0GCP\u00a0&\u00a0Azure (2025 Term 3)",
+      "CNCF - Cartography: Map Azure and GCP cloud resources (2025 Term 3)"
+    ]
+  },
+  "Carvel": {
+    "org_title": "Carvel",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Carvel: kctrl to support exporting package repository as tar"
+    ]
+  },
+  "Certifier Framework": {
+    "org_title": "Certifier Framework",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CCC - Certifier Framework: Expanding Platform and Application Opportunities"
+    ]
+  },
+  "Chaos Mesh": {
+    "org_title": "Chaos Mesh",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 5,
+    "projects": [
+      "CNCF - Chaos Mesh: Chaos Engineering as a Service",
+      "CNCF - Chaos Mesh: Enriching AWS chaos",
+      "CNCF - Chaos Mesh: Interactive Katacoda Playground for Chaos Experiment Examples",
+      "CNCF - Chaos Mesh: Monitoring Metrics about Chaos Mesh",
+      "CNCF - Chaos Mesh: Observability for StressChaos (2024 Term 1)"
+    ]
+  },
+  "Checkpatch Documentation": {
+    "org_title": "Checkpatch Documentation",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Linux Kernel: Checkpatch Documentation"
+    ]
+  },
+  "Cilium": {
+    "org_title": "Cilium",
+    "terms": [
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 8,
+    "projects": [
+      "CNCF - Cilium: Cilium Project Pillar Pages (2026 Term 1)",
+      "CNCF - Cilium: Cilium Technical Outcomes (2024 Term 2)",
+      "CNCF - Cilium: Document technical outcomes on website (2025 Term 2)",
+      "CNCF - Cilium: Evaluate SEO, AEO, and AIO for cilium.io (2025 Term 3)",
+      "CNCF - Cilium: Governance Documentation (2024 Term 1)",
+      "CNCF - Cilium: Improving Security posture of the Cilium/Hubble/Tetragon release process",
+      "CNCF - Cilium: Tetragon Implement a Kubernetes operator to maintain pod IP to pod metadata mapping",
+      "CNCF - Cilium: Website Use Cases pages"
+    ]
+  },
+  "Cloud Native Buildpacks": {
+    "org_title": "Cloud Native Buildpacks",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - Cloud Native Buildpacks: Design and implement Buildpack Registry Search",
+      "CNCF - Cloud Native Buildpacks: Multi-Architecture Builds Support",
+      "CNCF - Cloud Native Buildpacks: Pack Performance enhancements",
+      "CNCF - Cloud Native Buildpacks: Proof of concept making multiarch images with buildkit (2024 Term 1)"
+    ]
+  },
+  "CloudNativePG": {
+    "org_title": "CloudNativePG",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - CloudNativePG: Chaos Testing (2025 Term 3)",
+      "CNCF - CloudNativePG: Declarative Management of PostgreSQL FDWs (2025 Term 2)",
+      "CNCF - CloudNativePG: Rebuild documentation for multi-version support with Docusaurus (2025 Term 3)"
+    ]
+  },
+  "Cloudforet NHN cloud Plugin Development": {
+    "org_title": "Cloudforet NHN cloud Plugin Development",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Cloudforet NHN cloud Plugin Development - UNPAID 2024 Mentorship program"
+    ]
+  },
+  "Cloudforet Naver cloud Plugin Development": {
+    "org_title": "Cloudforet Naver cloud Plugin Development",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Cloudforet Naver cloud Plugin Development - UNPAID 2023 Mentorship program"
+    ]
+  },
+  "Cloudforet Plugin Development": {
+    "org_title": "Cloudforet Plugin Development",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Cloudforet Plugin Development - UNPAID 2023 Mentorship program"
+    ]
+  },
+  "Copacetic": {
+    "org_title": "Copacetic",
+    "terms": [
+      "2024 Summer",
+      "2025 Summer"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Copacetic: Add new scenarios to Copa's existing image patching features (2024 Term 2)",
+      "CNCF - Copacetic: Wiz Scanning Support (2025 Term 2)"
+    ]
+  },
+  "CoreDNS": {
+    "org_title": "CoreDNS",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - CoreDNS: Add ACME protocol support for certificate management with DNS",
+      "CNCF - CoreDNS: Add DNS-over-QUIC (DoQ) and/or DNS-over-HTTP/3 (DoH3) support"
+    ]
+  },
+  "Cortex": {
+    "org_title": "Cortex",
+    "terms": [],
+    "total_projects": 5,
+    "projects": [
+      "CNCF - Cortex: API to import Prometheus & Thanos blocks",
+      "CNCF - Cortex: Automated nightly benchmarks",
+      "CNCF - Cortex: Cue support and validation for the Cortex config",
+      "CNCF - Cortex: Experimental Auth Gateway",
+      "CNCF - Cortex: Switch Cortex Ruler to query Query Frontend"
+    ]
+  },
+  "Crossplane": {
+    "org_title": "Crossplane",
+    "terms": [
+      "2024 Summer"
+    ],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - Crossplane: Automated end-to-end testing infrastructure",
+      "CNCF - Crossplane: Document and add automated testing for pulling packages from private registries",
+      "CNCF - Crossplane: Make Crossplane Easy - Improving the Developer Experience (2024 Term 2)",
+      "CNCF - Crossplane: Report breaking changes in CustomResourceDefinition schemas for Pull Requests"
+    ]
+  },
+  "Decentralized Blockchain Network Operation Dashboard": {
+    "org_title": "Decentralized Blockchain Network Operation Dashboard",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Decentralized Blockchain Network Operation Dashboard"
+    ]
+  },
+  "Devfile": {
+    "org_title": "Devfile",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Devfile: Add Compose file support in the spec API",
+      "CNCF - Devfile: Add Compose file support in the spec API II",
+      "CNCF - Devfile: Add some syntax sugar to speficy the components that are deployed at startup and tho"
+    ]
+  },
+  "Drasi": {
+    "org_title": "Drasi",
+    "terms": [
+      "2026 Spring"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Drasi: IoT: MQTT integration and real-time sensor monitoring (2026 Term 1)"
+    ]
+  },
+  "Enabling Enterprise Organizational Blockchain Interoperability": {
+    "org_title": "Enabling Enterprise Organizational Blockchain Interoperability",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Enabling Enterprise Organizational Blockchain Interoperability"
+    ]
+  },
+  "Enhancing Android Support with Updated web3j-android Integration": {
+    "org_title": "Enhancing Android Support with Updated web3j-android Integration",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Web3j: Enhancing Android Support with Updated web3j-android Integration"
+    ]
+  },
+  "Envoy Gateway": {
+    "org_title": "Envoy Gateway",
+    "terms": [
+      "2024 Fall",
+      "2025 Spring",
+      "2025 Summer"
+    ],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - Envoy Gateway: Enhancing Envoy Gateway Documentation Using CNCF Tech Docs.. (2025 Term 1)",
+      "CNCF - Envoy Gateway: IPv4/IPv6 Dual Stack Support (2024 Term 3)",
+      "CNCF - Envoy Gateway: Integrating CNCF Fuzzing Framework for Envoy Gateway (2025 Term 1)",
+      "CNCF - Envoy Gateway: Progressive Envoy Proxy Rollouts during Gateway Upgrades (2025 Term 2)"
+    ]
+  },
+  "Evaluate and Improve checkpatch.pl": {
+    "org_title": "Evaluate and Improve checkpatch.pl",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Linux Kernel: Evaluate and Improve checkpatch.pl"
+    ]
+  },
+  "Fablo": {
+    "org_title": "Fablo",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "LFDT - Fablo: Testing, documentation, and ensuring feature parity across Fabric v2 and v3"
+    ]
+  },
+  "Fixes and performance improvements": {
+    "org_title": "Fixes and performance improvements",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "XDP redirect: Fixes and performance improvements"
+    ]
+  },
+  "Fluid": {
+    "org_title": "Fluid",
+    "terms": [
+      "2026 Spring"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Fluid: Design and implement a CLI tool for Fluid (2026 Term 1)",
+      "CNCF - Fluid: Extend cache runtime interface for full data lifecycle (2026 Term 1)",
+      "CNCF - Fluid: Modernize unit testing framework and increase UT coverage (2026 Term 1)"
+    ]
+  },
+  "Flux": {
+    "org_title": "Flux",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Flux: Conformance tests for AWS (2024 Term 1)"
+    ]
+  },
+  "Formal Verification of Hyperledger Fabric Chaincode": {
+    "org_title": "Formal Verification of Hyperledger Fabric Chaincode",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Formal Verification of Hyperledger Fabric Chaincode"
+    ]
+  },
+  "Formal verification of the SweRV-EL2 core": {
+    "org_title": "Formal verification of the SweRV-EL2 core",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "RISC-V Mentorship: Formal verification of the SweRV-EL2 core"
+    ]
+  },
+  "From UDB to Implementations": {
+    "org_title": "From UDB to Implementations",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Code Gen: From UDB to Implementations"
+    ]
+  },
+  "GVCR": {
+    "org_title": "GVCR",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger - GVCR: Secure Verifiable Credential Registries (VCR) for GitHub & GitLab"
+    ]
+  },
+  "Harbor": {
+    "org_title": "Harbor",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 21,
+    "projects": [
+      "CNCF - Harbor: An official Golang API client and CLI for Harbor",
+      "CNCF - Harbor: Eventing System for Harbor Satellite (2025 Term 2)",
+      "CNCF - Harbor: Extend Harbor's Pluggable Scanner API for Runtime Behavior Profiles (2025 Term 3)",
+      "CNCF - Harbor: Ground Control for Harbor Satellite (2025 Term 2)",
+      "CNCF - Harbor: Harbor CLI (2024 Term 1)",
+      "CNCF - Harbor: Harbor CLI (2024 Term 2)",
+      "CNCF - Harbor: Harbor CLI (2024 Term 3)",
+      "CNCF - Harbor: Harbor CLI (2025 Term 1)",
+      "CNCF - Harbor: Harbor CLI (2026 Term 1)",
+      "CNCF - Harbor: Harbor CLI - System Settings and Configuration (2025 Term 3)"
+    ]
+  },
+  "Hardware Abstraction Layer Transitional Library for Software to Hardware Posits For RISC-V": {
+    "org_title": "Hardware Abstraction Layer Transitional Library for Software to Hardware Posits For RISC-V",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hardware Abstraction Layer Transitional Library for Software to Hardware Posits For RISC-V - Part II"
+    ]
+  },
+  "Headlamp": {
+    "org_title": "Headlamp",
+    "terms": [
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 11,
+    "projects": [
+      "CNCF - Headlamp: Add Cluster API to Headlamp: Cluster lifecycle management UI (2026 Term 1)",
+      "CNCF - Headlamp: Add Kubeflow to Headlamp: ML workflow management UI (2026 Term 1)",
+      "CNCF - Headlamp: Add Strimzi to Headlamp: Kubernetes Kafka management UI (2026 Term 1)",
+      "CNCF - Headlamp: Build Plugin Installation Container (2025 Term 1)",
+      "CNCF - Headlamp: Gateway API Service Mesh Visualization (2025 Term 2)",
+      "CNCF - Headlamp: Instrument with OpenTelemetry (2025 Term 1)",
+      "CNCF - Headlamp: Karpenter Autoscaling Insights and Management (2025 Term 2)",
+      "CNCF - Headlamp: Kubernetes API caching, pagination & search (2025 Term 2)",
+      "CNCF - Headlamp: Make a Headlamp plugin for KEDA (2025 Term 1)",
+      "CNCF - Headlamp: Polish Knative support in Headlamp: Serverless workload management UI (2026 Term 1)"
+    ]
+  },
+  "Hiero": {
+    "org_title": "Hiero",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "LFDT - Hiero: Contributor Identity Verification Prototype"
+    ]
+  },
+  "Hypereldger": {
+    "org_title": "Hypereldger",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hypereldger - Support Clique for Besu on HL Labs BAF"
+    ]
+  },
+  "Hyperledger": {
+    "org_title": "Hyperledger",
+    "terms": [],
+    "total_projects": 71,
+    "projects": [
+      "Hyperledger - An object-key-value mapper for Hyperledger Fabric",
+      "Hyperledger - Automated Fault-Tolerant HTLC for Cross-Chain Atomic Asset Exchange",
+      "Hyperledger - Automated Testing for Climate Emissions Ledger",
+      "Hyperledger - Automated gateways through smart contracts",
+      "Hyperledger - Benchmarking Cross-Chain Bridges",
+      "Hyperledger - Blockchain Integration for Climate Emissions Data with Fabric and Cactus",
+      "Hyperledger - Blockchain Network Operation in a Decentralized Way",
+      "Hyperledger - Cacti - Implement Standardized Secure Asset Transfer Protocol",
+      "Hyperledger - Cacti - Ledger Data Sharing with Proof in Besu and Ethereum",
+      "Hyperledger - Cacti - Polkadot connector"
+    ]
+  },
+  "Hyperledger Besu": {
+    "org_title": "Hyperledger Besu",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Besu - Create K8 / Openshift Operators"
+    ]
+  },
+  "Hyperledger Cacti": {
+    "org_title": "Hyperledger Cacti",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Cacti - Core Operators Modules for DLTs"
+    ]
+  },
+  "Hyperledger Cactus": {
+    "org_title": "Hyperledger Cactus",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Cactus - Cactus-samples - Business Logic Plugins for Hyperledger Cactus"
+    ]
+  },
+  "Hyperledger Caliper": {
+    "org_title": "Hyperledger Caliper",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Caliper - Declarative workload behavior definition for Hyperledger Caliper"
+    ]
+  },
+  "Hyperledger Cello": {
+    "org_title": "Hyperledger Cello",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "Hyperledger Cello - Operate Blockchain Network in an Efficient Way",
+      "Hyperledger Cello - Operate and Govern Blockchain Networks in Decentralized Way",
+      "LFDT - Hyperledger Cello: Automated Testing and Version Upgrade"
+    ]
+  },
+  "Hyperledger Collaborative Learning": {
+    "org_title": "Hyperledger Collaborative Learning",
+    "terms": [],
+    "total_projects": 13,
+    "projects": [
+      "Hyperledger Collaborative Learning - A Distributed Smart Contract Management - Unpaid",
+      "Hyperledger Collaborative Learning - An Optimized BFT on Fabric - Unpaid",
+      "Hyperledger Collaborative Learning - Design and Spec DIDMan based openwallet - Unpaid",
+      "Hyperledger Collaborative Learning - Extend DRman & GitVCR for Gitlab - Unpaid",
+      "Hyperledger Collaborative Learning - Fabric ERC tokens for assets data trading - Unpaid",
+      "Hyperledger Collaborative Learning - Fabric Token SDK Lab Support for Hyperledger Caliper B - Unpaid",
+      "Hyperledger Collaborative Learning - Hyperledger Fabric Gateway Support for Fabric Private - Unpaid",
+      "Hyperledger Collaborative Learning - Improve Documentation for DRMan - Unpaid",
+      "Hyperledger Collaborative Learning - Integrate new BFT protocol with Fabric - Unpaid",
+      "Hyperledger Collaborative Learning - Privacy-preserving data sharing for SLAs on Fabric - Unpaid"
+    ]
+  },
+  "Hyperledger Fabric": {
+    "org_title": "Hyperledger Fabric",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "Hyperledger Fabric - Add Interactive Examples to Fabric Python SDK",
+      "Hyperledger Fabric - Distributed Citizens Pulse Platform For State/City Council"
+    ]
+  },
+  "Hyperledger Fabric + Aries Integration": {
+    "org_title": "Hyperledger Fabric + Aries Integration",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Fabric + Aries Integration - To Support Fabric as Blockchain Ledger"
+    ]
+  },
+  "Hyperledger Fabric Token SDK Sample": {
+    "org_title": "Hyperledger Fabric Token SDK Sample",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "LFDT - Hyperledger Fabric Token SDK Sample: Update and Feature Completion"
+    ]
+  },
+  "Hyperledger Iroha": {
+    "org_title": "Hyperledger Iroha",
+    "terms": [],
+    "total_projects": 5,
+    "projects": [
+      "Hyperledger Iroha - Blueprint-like interface for Iroha Special Instructions",
+      "Hyperledger Iroha - Extend HL Iroha queries with optional arguments",
+      "Hyperledger Iroha - Integration with Hyperledger Quilt",
+      "Hyperledger Iroha - Making Data Model Modular for Interoperability with Other Projects",
+      "Hyperledger Iroha - Reworking Consensus API"
+    ]
+  },
+  "Hyperledger Iroha + Burrow": {
+    "org_title": "Hyperledger Iroha + Burrow",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Iroha + Burrow - Extend Existing Solidity VM Integration"
+    ]
+  },
+  "Hyperledger Iroha + Cactus": {
+    "org_title": "Hyperledger Iroha + Cactus",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Iroha + Cactus - Integration"
+    ]
+  },
+  "Hyperledger Solang": {
+    "org_title": "Hyperledger Solang",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Solang - Implement two compiler passes for the Solang Solidity Compiler"
+    ]
+  },
+  "Hyperledger Umbra": {
+    "org_title": "Hyperledger Umbra",
+    "terms": [],
+    "total_projects": 4,
+    "projects": [
+      "Hyperledger Umbra - Adding Network Fuzzing Capabilities",
+      "Hyperledger Umbra - Build a University Course on Hyperledger Fabric",
+      "Hyperledger Umbra - Chaos Monkey Engineering in Umbra Scalability Tests",
+      "Hyperledger Umbra - Scaling Experiments"
+    ]
+  },
+  "IPP scan (or virtual MF device) server (Scanner Application)": {
+    "org_title": "IPP scan (or virtual MF device) server (Scanner Application)",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Open Printing: IPP scan (or virtual MF device) server (Scanner Application)"
+    ]
+  },
+  "Implementing DIDMan-Based Openwallet for Hyperledger Indy Ecosystem": {
+    "org_title": "Implementing DIDMan-Based Openwallet for Hyperledger Indy Ecosystem",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Implementing DIDMan-Based Openwallet for Hyperledger Indy Ecosystem"
+    ]
+  },
+  "Inspektor Gadget": {
+    "org_title": "Inspektor Gadget",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2025 Spring",
+      "2025 Summer"
+    ],
+    "total_projects": 10,
+    "projects": [
+      "CNCF - Inspektor Gadget: Building gadgets with Rust (2025 Term 1)",
+      "CNCF - Inspektor Gadget: DNS/HTTP Event Generation Capabilities (2024 Term 3)",
+      "CNCF - Inspektor Gadget: Exploring Chaos Engineering with eBPF and Inspektor Gadget (2024 Term 3)",
+      "CNCF - Inspektor Gadget: Implementing unit tests (2025 Term 1)",
+      "CNCF - Inspektor Gadget: Inspekting and analysing gadgets (2025 Term 1)",
+      "CNCF - Inspektor Gadget: New gadget for detecting deadlocks (2024 Term 3)",
+      "CNCF - Inspektor Gadget: Support for new types of eBPF programs (2024 Term 1)",
+      "CNCF - Inspektor Gadget: Testing Inspektor Gadget gadgets on different kernel versions (2024 Term 3)",
+      "CNCF - Inspektor Gadget: Testing framework for image-based gadgets (2024 Term 1)",
+      "CNCF - Inspektor Gadget: Traceloop GTM Strategy and Execution (2025 Term 2)"
+    ]
+  },
+  "Integrate kernel development tools with CodeChecker's Web UI": {
+    "org_title": "Integrate kernel development tools with CodeChecker's Web UI",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CodeChecker: Integrate kernel development tools with CodeChecker's Web UI"
+    ]
+  },
+  "Integrate kernel development tools with Klever's Web UI": {
+    "org_title": "Integrate kernel development tools with Klever's Web UI",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Klever: Integrate kernel development tools with Klever's Web UI"
+    ]
+  },
+  "Integrating Substrate Framework with Hyperledger Fabric for Enhanced Interoperability": {
+    "org_title": "Integrating Substrate Framework with Hyperledger Fabric for Enhanced Interoperability",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Integrating Substrate Framework with Hyperledger Fabric for Enhanced Interoperability"
+    ]
+  },
+  "Iroha 1": {
+    "org_title": "Iroha 1",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger - Iroha 1: extend queries with optional arguments"
+    ]
+  },
+  "Islet": {
+    "org_title": "Islet",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CCC - Islet: Strengthening Security through Fuzz Testing"
+    ]
+  },
+  "Istio": {
+    "org_title": "Istio",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2025 Spring",
+      "2025 Summer"
+    ],
+    "total_projects": 10,
+    "projects": [
+      "CNCF - Istio: Documentation for Ambient Mesh",
+      "CNCF - Istio: Implement new site search (2024 Term 3)",
+      "CNCF - Istio: Implement new site search (2025 Term 1)",
+      "CNCF - Istio: Implement performance testing",
+      "CNCF - Istio: Improve Test Coverage for Istio Ambient Mesh (2024 Term 1)",
+      "CNCF - Istio: Improve documentation build infrastructure (2024 Term 3)",
+      "CNCF - Istio: Improve documentation build infrastructure (2025 Term 1)",
+      "CNCF - Istio: Multi-cluster Ambient testing expansion (2025 Term 2)",
+      "CNCF - Istio: Support TLS for Istio metrics endpoints (2025 Term 1)",
+      "CNCF - Istio: Update documentation CMS build pipeline (2025 Term 2)"
+    ]
+  },
+  "Jaeger": {
+    "org_title": "Jaeger",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 20,
+    "projects": [
+      "CNCF - Jaeger: AI-Powered Trace Analysis with Local LLM Support (2026 Term 1)",
+      "CNCF - Jaeger: Build official support in Jaeger for Elasticsearch 8",
+      "CNCF - Jaeger: Combine three distinct graph views in Jaeger UI into one",
+      "CNCF - Jaeger: Implement Critical Path analysis",
+      "CNCF - Jaeger: Jaeger demo on Kubernetes (2025 Term 2)",
+      "CNCF - Jaeger: Jaeger v2 Helm Chart (2024 Term 3)",
+      "CNCF - Jaeger: Jaeger v2 Kubernetes Operator (2024 Term 3)",
+      "CNCF - Jaeger: Jaeger-V2 Kafka-based architecture (2024 Term 2)",
+      "CNCF - Jaeger: Jaeger-V2 Observability (2024 Term 1)",
+      "CNCF - Jaeger: Jaeger-V2 Observability and Healthchecks (2024 Term 2)"
+    ]
+  },
+  "K8sGPT": {
+    "org_title": "K8sGPT",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - K8sGPT: Enhance K8sGPT's analyzers Unit Test Coverage (2024 Term 1)"
+    ]
+  },
+  "KCL": {
+    "org_title": "KCL",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Spring"
+    ],
+    "total_projects": 11,
+    "projects": [
+      "CNCF - KCL: A test framework developed for the KCL package management tool (2025 Term 1)",
+      "CNCF - KCL: KCL IDE Quick Fix (2024 Term 1)",
+      "CNCF - KCL: KCL IDE Update KCL Dependencies (2024 Term 1)",
+      "CNCF - KCL: KCL Language Server Protocol Support on Lsp4IJ for Jetbrains IDEs (2024 Term 3)",
+      "CNCF - KCL: KCL Package Management Dependencies Sparse Checkout (2024 Term 2)",
+      "CNCF - KCL: KCL Package Version Management (2024 Term 1)",
+      "CNCF - KCL: KPM & LSP Integrated (2025 Term 1)",
+      "CNCF - KCL: New local dependency storage for KCL package management tool (2024 Term 3)",
+      "CNCF - KCL: Optimization of KCL LSP prompt information (2024 Term 2)",
+      "CNCF - KCL: Supports tree-sitter for KCL (2024 Term 2)"
+    ]
+  },
+  "KWOK": {
+    "org_title": "KWOK",
+    "terms": [
+      "2024 Summer"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - KWOK: Enhancement of Technical Outcomes (2024 Term 2)",
+      "CNCF - KWOK: Enhancement of Test Cases (2024 Term 2)"
+    ]
+  },
+  "Kagent": {
+    "org_title": "Kagent",
+    "terms": [
+      "2025 Fall"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kagent: Building cloud native agents for Kagent (2025 Term 3)"
+    ]
+  },
+  "Karmada": {
+    "org_title": "Karmada",
+    "terms": [
+      "2024 Fall",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2026 Spring"
+    ],
+    "total_projects": 27,
+    "projects": [
+      "CNCF - Karmada: Add Karmada API documentation on the website",
+      "CNCF - Karmada: Bundle third-party resources into the Resource Interpreter framework",
+      "CNCF - Karmada: Certificate Lifecycle Management  (2024 Term 2)",
+      "CNCF - Karmada: Cluster Resource modeling",
+      "CNCF - Karmada: Collect and visualize Karmada metrics (2024 Term 3)",
+      "CNCF - Karmada: Dashboard development",
+      "CNCF - Karmada: Design & Develop FederatedResourceQuota, SearchRegistry & MultiClusterIngress page",
+      "CNCF - Karmada: Develop Override policy, Resource Binding, Work Page",
+      "CNCF - Karmada: Develop Propagation policy, Settings, About Pages",
+      "CNCF - Karmada: Enable configurable resource interpreter"
+    ]
+  },
+  "Keptn": {
+    "org_title": "Keptn",
+    "terms": [],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - Keptn: Generate service skeleton via CLI",
+      "CNCF - Keptn: Improve Prometheus integration and exposure of Prometheus metrics",
+      "CNCF - Keptn: Provide a hub for Keptn integrations",
+      "CNCF - Keptn: Support for generic webhook execution"
+    ]
+  },
+  "Kgateway": {
+    "org_title": "Kgateway",
+    "terms": [
+      "2025 Summer"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Kgateway: Automated scale tests for kgateway (2025 Term 2)",
+      "CNCF - Kgateway: OpenTelemetry Observability for AI Extensions (2025 Term 2)"
+    ]
+  },
+  "Kmesh": {
+    "org_title": "Kmesh",
+    "terms": [
+      "2025 Fall",
+      "2025 Spring",
+      "2026 Spring"
+    ],
+    "total_projects": 8,
+    "projects": [
+      "CNCF - Kmesh: Add the Kmesh e2e Test (2025 Term 1)",
+      "CNCF - Kmesh: Improve IPsec Stability and Usability (2025 Term 3)",
+      "CNCF - Kmesh: Kmesh eBPF unit test (2025 Term 1)",
+      "CNCF - Kmesh: Metrics for TCP Long Connection (2025 Term 1)",
+      "CNCF - Kmesh: Optimize long connection load balancing (2026 Term 1)",
+      "CNCF - Kmesh: Re-design and implement the Kmesh website (2025 Term 1)",
+      "CNCF - Kmesh: Replace Waypoint with Orion (2025 Term 3)",
+      "CNCF - Kmesh: Support multi-clusters (2026 Term 1)"
+    ]
+  },
+  "Knative": {
+    "org_title": "Knative",
+    "terms": [
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2026 Spring"
+    ],
+    "total_projects": 9,
+    "projects": [
+      "CNCF - Knative: Applying pre-prepared website design (2024 Term 2)",
+      "CNCF - Knative: Contributor Journey Research (2024 Term 1)",
+      "CNCF - Knative: Create high fidelity audio and animations to Educational Game (2025 Term 1)",
+      "CNCF - Knative: Design and Implement Levels for Educational Game (2025 Term 1)",
+      "CNCF - Knative: Enhance Knative Educational Game & web deployment (2026 Term 1)",
+      "CNCF - Knative: Enhancing the Knative func CLI Experience (2025 Term 3)",
+      "CNCF - Knative: Improve Knative Eventing Onboarding (2024 Term 2)",
+      "CNCF - Knative: Porting Knative Serving to Microshift",
+      "CNCF - Knative: Self-Balancing Knative Kafka Broker partitions"
+    ]
+  },
+  "Knative Eventing": {
+    "org_title": "Knative Eventing",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Knative Eventing: Cross Namespace Event Links (2024 Term 1)"
+    ]
+  },
+  "Konveyor": {
+    "org_title": "Konveyor",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 12,
+    "projects": [
+      "CNCF - Konveyor: Add Integration test suite and components testing to Konveyor",
+      "CNCF - Konveyor: Extend use-case of detecting deprecated Kubernetes API usage",
+      "CNCF - Konveyor: Move2Kube Advanced Resources support and enhancement  (2024 Term 1)",
+      "CNCF - Konveyor: Move2Kube Allow customizations be added as remote git repo path",
+      "CNCF - Konveyor: Move2Kube Consume Move2Kube through a plugin on Eclipse",
+      "CNCF - Konveyor: Move2Kube Consume Move2Kube through a plugin on VSCode",
+      "CNCF - Konveyor: Move2Kube Exploratory approaches to artifact manipulation (2024 Term 1)",
+      "CNCF - Konveyor: Move2Kube Implement a test suite",
+      "CNCF - Konveyor: Move2Kube Simplify plugin architecture of m2k (2024 Term 1)",
+      "CNCF - Konveyor: Move2Kube: Advanced Resources support - ArgoCD, Tekton, Stateful Set, etc."
+    ]
+  },
+  "Konveyor AI": {
+    "org_title": "Konveyor AI",
+    "terms": [
+      "2024 Fall"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Konveyor AI: Data Querying for Kai & InstructLab Integration Potential (2024 Term 3)",
+      "CNCF - Konveyor AI: IntelliJ plugin for Real-Time Updates with analyzer-lsp (2024 Term 3)"
+    ]
+  },
+  "Krkn": {
+    "org_title": "Krkn",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Krkn: Chaos scenario rollback feature (2025 Term 2)",
+      "CNCF - Krkn: Implementing the resiliency score feature (2025 Term 3)"
+    ]
+  },
+  "Kube State Metrics": {
+    "org_title": "Kube State Metrics",
+    "terms": [
+      "2025 Fall"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kube State Metrics: Automate the release process (2025 Term 3)"
+    ]
+  },
+  "KubeArmor": {
+    "org_title": "KubeArmor",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring"
+    ],
+    "total_projects": 24,
+    "projects": [
+      "CNCF - KubeArmor: Add BTF and BPF CO-RE Support to KubeArmor",
+      "CNCF - KubeArmor: Adding OpenTelemetry Support",
+      "CNCF - KubeArmor: Dashboards for application behavior and KubeArmor state (2024 Term 1)",
+      "CNCF - KubeArmor: Extend Support Matrix and Document Usecases",
+      "CNCF - KubeArmor: Extend kArmor to include KubeArmor configuration",
+      "CNCF - KubeArmor: Extending kubearmor-cli-tool filtering options",
+      "CNCF - KubeArmor: Implement DNS visibility with KubeArmor",
+      "CNCF - KubeArmor: Implement DNS visibility with KubeArmor II",
+      "CNCF - KubeArmor: Implement Fuzz testing for KubeArmor Components (2024 Term 3)",
+      "CNCF - KubeArmor: Improve System Test Coverage and Pratices for KubeArmor (2024 Term 2)"
+    ]
+  },
+  "KubeEdge": {
+    "org_title": "KubeEdge",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 44,
+    "projects": [
+      "CNCF - KubeEdge: Add case study center in website",
+      "CNCF - KubeEdge: Auto Generate KubeEdge API Document (2024 Term 1)",
+      "CNCF - KubeEdge: Cloud-Edge Speculative Decoding for LLM via KubeEdge-Ianvs (2024 Term 3)",
+      "CNCF - KubeEdge: Cloud-Robotic AI Benchmarking for Edge-cloud Collaborative Lifelong Learning",
+      "CNCF - KubeEdge: Community Website Comprehensive Upgrade Project: Homepage Renewal\u2026 (2025 Term 1)",
+      "CNCF - KubeEdge: Comprehensive Example Restoration for Ianvs (2025 Term 3)",
+      "CNCF - KubeEdge: Decouple Node Cooperation and Batch Management in EdgeApplication (2024 Term 3)",
+      "CNCF - KubeEdge: Deep Integration with AMD Edge Nodes (2025 Term 3)",
+      "CNCF - KubeEdge: Deploy Small Language Models & OPEA Integration (2025 Term 3)",
+      "CNCF - KubeEdge: Design and add more e2e tests especially for edge scenarios"
+    ]
+  },
+  "KubeSlice": {
+    "org_title": "KubeSlice",
+    "terms": [
+      "2025 Fall"
+    ],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - KubeSlice: Comprehensive Unit and Integration Tests for kubeslice-cli (2025 Term 3)",
+      "CNCF - KubeSlice: Enhance and Automate E2E Testing Across the Ecosystem (2025 Term 3)",
+      "CNCF - KubeSlice: Implement Custom Topology Definition for a Slice (2025 Term 3)",
+      "CNCF - KubeSlice: Implement Dynamic IPAM for the Slice Overlay Network (2025 Term 3)"
+    ]
+  },
+  "KubeStellar": {
+    "org_title": "KubeStellar",
+    "terms": [
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 20,
+    "projects": [
+      "CNCF - KubeStellar: Allow a WDS to work with more than one ITS (2025 Term 3)",
+      "CNCF - KubeStellar: Building a Plugin System (2025 Term 2)",
+      "CNCF - KubeStellar: Design System Foundations (2025 Term 2)",
+      "CNCF - KubeStellar: Developer Relations & Community Growth for KubeStellar UI (2025 Term 3)",
+      "CNCF - KubeStellar: Documentation and self-service enablement specialist (2026 Term 1)",
+      "CNCF - KubeStellar: Extending KubeFlex with a new Control Plane (2025 Term 2)",
+      "CNCF - KubeStellar: Implement Binding Policy Frontend with Backend Endpoints (2025 Term 1)",
+      "CNCF - KubeStellar: Implement KubeStellar controller logic to map WECs resources (2025 Term 3)",
+      "CNCF - KubeStellar: Implement a Binding Policy Backend to Support UI Frontend (2025 Term 1)",
+      "CNCF - KubeStellar: Implement a WDS Backend to Support UI Frontend Operations (2025 Term 1)"
+    ]
+  },
+  "Kubernetes": {
+    "org_title": "Kubernetes",
+    "terms": [
+      "2024 Fall",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 18,
+    "projects": [
+      "CNCF - Kubernetes: Add GPU support to Cluster API Provider GCP (CAPG)",
+      "CNCF - Kubernetes: Automation of AMI build/test/publish pipelines for Cluster API Provider AWS",
+      "CNCF - Kubernetes: Build a Go library and CLI for interacting with OpenBuildService",
+      "CNCF - Kubernetes: CAPA Reimagining how we handle AWS account preparation",
+      "CNCF - Kubernetes: CAPA: Add OpenTelemetry support (2026 Term 1)",
+      "CNCF - Kubernetes: CAPA: Improve AMI publication and maintenance (2026 Term 1)",
+      "CNCF - Kubernetes: CAPG Add telemetry and profiling support",
+      "CNCF - Kubernetes: Cluster API Provider GCP",
+      "CNCF - Kubernetes: Create Application for Elections Authenticated by External Oauth",
+      "CNCF - Kubernetes: Graduate kubeadm WaitForAllControlPlaneComponents to GA (2025 Term 2)"
+    ]
+  },
+  "Kubernetes Policy WG": {
+    "org_title": "Kubernetes Policy WG",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Kubernetes Policy WG: Falco Adapter",
+      "CNCF - Kubernetes Policy WG: Image Scanner Adapter",
+      "CNCF - Kubernetes Policy WG: KubeArmor support for Policy Report CRD"
+    ]
+  },
+  "Kubernetes SIG Architecture": {
+    "org_title": "Kubernetes SIG Architecture",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes SIG Architecture: Develop tools for evaluating dependency updates to Kubernetes"
+    ]
+  },
+  "Kubernetes SIG ContribEx": {
+    "org_title": "Kubernetes SIG ContribEx",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Kubernetes SIG ContribEx: Creating Katacoda Scenarios To Help New Contributors",
+      "CNCF - Kubernetes SIG ContribEx: Improvements to Kubernetes maintainers-related automation"
+    ]
+  },
+  "Kubernetes SIG Network": {
+    "org_title": "Kubernetes SIG Network",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes SIG Network: Documentation assessment"
+    ]
+  },
+  "Kubernetes SIG Project Kubespray": {
+    "org_title": "Kubernetes SIG Project Kubespray",
+    "terms": [
+      "2024 Summer"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes SIG Project Kubespray: bug fixes & enhance helm support for add-ons (2024 Term 2)"
+    ]
+  },
+  "Kubernetes SIG Storage": {
+    "org_title": "Kubernetes SIG Storage",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes SIG Storage: Kubernetes working group for CSI driver"
+    ]
+  },
+  "Kubernetes SIG Usability": {
+    "org_title": "Kubernetes SIG Usability",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes SIG Usability: Qualitative analysis of user interview recordings for Jobs-to-Be-do"
+    ]
+  },
+  "Kubernetes WG Policy": {
+    "org_title": "Kubernetes WG Policy",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes WG Policy: CIS Benchmarks Policy Report"
+    ]
+  },
+  "Kubernetes and Elekto": {
+    "org_title": "Kubernetes and Elekto",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Kubernetes and Elekto: Elections Security Improvements"
+    ]
+  },
+  "Kubescape": {
+    "org_title": "Kubescape",
+    "terms": [
+      "2024 Summer"
+    ],
+    "total_projects": 10,
+    "projects": [
+      "CNCF - Kubescape: Advanced Kubescape plugin features for VSCode (2024 Term 2)",
+      "CNCF - Kubescape: Backstage plugin that adheres to the new plugin system (2024 Term 2)",
+      "CNCF - Kubescape: Build an admission controller for Kubescape",
+      "CNCF - Kubescape: Build debugging capabilities for Helm",
+      "CNCF - Kubescape: Implement security controls based on penetration testing best practices",
+      "CNCF - Kubescape: Prometheus exporter for image vulnerabilities",
+      "CNCF - Kubescape: Release engineering: add Kubescape to commonly-requested package managers",
+      "CNCF - Kubescape: Store Kubescape configuration scan results as CRs",
+      "CNCF - Kubescape: Upgrade the documentation publishing pipeline for Kubescape controls",
+      "CNCF - Kubescape: Vulnerability-based Dockerfile generator"
+    ]
+  },
+  "Kubevela": {
+    "org_title": "Kubevela",
+    "terms": [
+      "2024 Spring"
+    ],
+    "total_projects": 14,
+    "projects": [
+      "CNCF - Kubevela: Auto-generate the TypeScript and Java languages API SDK",
+      "CNCF - Kubevela: Build Gitops continuous deployment tools on kubevela",
+      "CNCF - Kubevela: Building An Machine Learning Platform on KubeVela",
+      "CNCF - Kubevela: Enhance multi-cluster observability",
+      "CNCF - Kubevela: Expand multiple database drivers for the API server",
+      "CNCF - Kubevela: Extend monitoring through VelaQL",
+      "CNCF - Kubevela: Extend the capability of KubeVela by making several useful addons",
+      "CNCF - Kubevela: Integration with developing time to provide consistent experience",
+      "CNCF - Kubevela: Management of Terraform state",
+      "CNCF - Kubevela: Support auto generation of CUE schema and docs from Go struct"
+    ]
+  },
+  "Kubewarden": {
+    "org_title": "Kubewarden",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Kubewarden: Kubewarden SDKs feature parity",
+      "CNCF - Kubewarden: Kubewarden policies enhancements"
+    ]
+  },
+  "Kuma": {
+    "org_title": "Kuma",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Kuma: Active monitoring of Cross Zone communication",
+      "CNCF - Kuma: Add status infos in Kubernetes CRDs"
+    ]
+  },
+  "Kyverno": {
+    "org_title": "Kyverno",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 49,
+    "projects": [
+      "CNCF - Kyverno: Artifact Hub listing of Kyverno Policy Library",
+      "CNCF - Kyverno: Automate Performance Testing",
+      "CNCF - Kyverno: CLI test schema and enhancements",
+      "CNCF - Kyverno: Chainsaw Tests For New Policy Types (2025 Term 1)",
+      "CNCF - Kyverno: Cleanup Policies, Phase 2",
+      "CNCF - Kyverno: Cleanup policy - Add deletion propagation support (2024 Term 3)",
+      "CNCF - Kyverno: Controller autogen - Implement new approach to autogen (2024 Term 3)",
+      "CNCF - Kyverno: Convert Kubernetes Best Practices Policies to CEL (2024 Term 1)",
+      "CNCF - Kyverno: Convert Sample Policies to CEL (2025 Term 3)",
+      "CNCF - Kyverno: DevRel (junior) mentorship (2026 Term 1)"
+    ]
+  },
+  "LALRPOP Parser, Intermediate Code Representation (ICR), and Code Optimization": {
+    "org_title": "LALRPOP Parser, Intermediate Code Representation (ICR), and Code Optimization",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger Solang: LALRPOP Parser, Intermediate Code Representation (ICR), and Code Optimization"
+    ]
+  },
+  "LF Energy": {
+    "org_title": "LF Energy",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "LF Energy - Hyphae APIS"
+    ]
+  },
+  "LF Networking": {
+    "org_title": "LF Networking",
+    "terms": [],
+    "total_projects": 19,
+    "projects": [
+      "LF Networking - 2023 FD.io Website UX Improvements",
+      "LF Networking - 2023 OpenDaylight Website Refresh",
+      "LF Networking - 2023 OpenDaylight's CI pipelines and containers Modernization",
+      "LF Networking - Anuket AI/ML Models for NFV Usecases",
+      "LF Networking - Anuket AI/ML Models for NFV Usecases R u0026D",
+      "LF Networking - Anuket AI/ML Models for NFV Usecases R&D",
+      "LF Networking - Anuket Integrating ViNePerf for Openstack and K8s Dataplane",
+      "LF Networking - Anuket Pre and Post Deployment Validation for Airship 2.0",
+      "LF Networking - Externalizing ONAP DBs to a separate namespace",
+      "LF Networking - FD.io Pure Go bindings for memif"
+    ]
+  },
+  "LF Networking ONAP": {
+    "org_title": "LF Networking ONAP",
+    "terms": [],
+    "total_projects": 4,
+    "projects": [
+      "LF Networking ONAP - Automation Testing - Portal/SDC",
+      "LF Networking ONAP - ETSI NFV APIs Conformance Test for OVP",
+      "LF Networking ONAP - Modeling/etsicatalog",
+      "LF Networking ONAP - Security Requirements - SDC"
+    ]
+  },
+  "LF Networking OPNFV": {
+    "org_title": "LF Networking OPNFV",
+    "terms": [],
+    "total_projects": 4,
+    "projects": [
+      "LF Networking OPNFV - Barometer CI Development and Test Case Creation",
+      "LF Networking OPNFV - Hardware Delivery Verification Tool Development and Testing",
+      "LF Networking OPNFV - Log-Analysis and Alerting for OPNFV-VSPERF",
+      "LF Networking OPNFV - Software Delivery Verification Tool Development and Testing"
+    ]
+  },
+  "LFDT": {
+    "org_title": "LFDT",
+    "terms": [],
+    "total_projects": 23,
+    "projects": [
+      "LFDT - Advanced Threshold Key Management",
+      "LFDT - BDLS Integration into Hyperledger Fabric",
+      "LFDT - BiniBFT - Integration with Fabric",
+      "LFDT - Blockchain-Based OAuth 2.0 Authorization in 5G Core Networks with Hyperledger Fabric",
+      "LFDT - Building a Snowflake Connection for AIFAQ",
+      "LFDT - Designing and implementing trust tasks",
+      "LFDT - Develop Technical Architecture for Developing Digital Twin to Reduce Greenhouse Gas Emissions",
+      "LFDT - Empirical Analysis of Cross-Chain Protocols",
+      "LFDT - Evaluate use of Unikernals for scaling controller & mediator instances in CREDEBL deployments",
+      "LFDT - Extensible Library of DLT Connectors for Hyperledger Cacti"
+    ]
+  },
+  "Learning Tokens for Hyperledger Community Building": {
+    "org_title": "Learning Tokens for Hyperledger Community Building",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Learning Tokens for Hyperledger Community Building"
+    ]
+  },
+  "Linkerd": {
+    "org_title": "Linkerd",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Linkerd: Add dynamic profiling to Linkerd Rust controllers",
+      "CNCF - Linkerd: Linkerd Dashboard Improvements",
+      "CNCF - Linkerd: Prototype multi-cluster service discovery and operations"
+    ]
+  },
+  "LitmusChaos": {
+    "org_title": "LitmusChaos",
+    "terms": [
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Spring",
+      "2026 Spring"
+    ],
+    "total_projects": 20,
+    "projects": [
+      "CNCF - LitmusChaos: Add Prometheus Metrics to Control Plane Service (2026 Term 1)",
+      "CNCF - LitmusChaos: Add event  u0026 alerts infrastructure to the litmus portal",
+      "CNCF - LitmusChaos: Add event & alerts infrastructure to the litmus portal",
+      "CNCF - LitmusChaos: CI/CD Integration, SDK Development & Chaos-CI-Lib Revamp (2025 Term 1)",
+      "CNCF - LitmusChaos: Chaos Center: Multiple Project Owners & Log Download API (2024 Term 1)",
+      "CNCF - LitmusChaos: Develop E2E dashboard with CI/CD pipeline details and enhance litmus e2e website",
+      "CNCF - LitmusChaos: Develop new feature and add integration tests for LitmusCTL",
+      "CNCF - LitmusChaos: Develop/Enhance E2E test-cases for ChaosCenter",
+      "CNCF - LitmusChaos: Enhance/Upgrade chaos operator and chaos exporter module",
+      "CNCF - LitmusChaos: Enhance/improve chaos center code base and redesign chaos workflow apis"
+    ]
+  },
+  "MLIR Convolution Vectorization": {
+    "org_title": "MLIR Convolution Vectorization",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "RISC-V Mentorship: MLIR Convolution Vectorization"
+    ]
+  },
+  "Meshery": {
+    "org_title": "Meshery",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 43,
+    "projects": [
+      "CNCF - Meshery: Adapter for AI and LLMs (2026 Term 1)",
+      "CNCF - Meshery: Adopt OCI as the packaging and distribution format for Meshery MeshModels",
+      "CNCF - Meshery: Cloud Native Playground",
+      "CNCF - Meshery: Design Configurator",
+      "CNCF - Meshery: Distributed client-side policy evaluation in WASM and Rego",
+      "CNCF - Meshery: Distributed workflow engine",
+      "CNCF - Meshery: End-to-End Testing with Playwright (2024 Term 2)",
+      "CNCF - Meshery: End-to-End Testing with Playwright (2024 Term 3)",
+      "CNCF - Meshery: Expand CLI capabilities for registry management (2024 Term 1)",
+      "CNCF - Meshery: Expand integration with Artifact Hub (2024 Term 1)"
+    ]
+  },
+  "Meshery/SMI": {
+    "org_title": "Meshery/SMI",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Meshery/SMI: Service mesh playground"
+    ]
+  },
+  "Metrics on Linux Kernel Patches, Code Review and Quality": {
+    "org_title": "Metrics on Linux Kernel Patches, Code Review and Quality",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Pasta: Metrics on Linux Kernel Patches, Code Review and Quality"
+    ]
+  },
+  "Microcks": {
+    "org_title": "Microcks",
+    "terms": [
+      "2025 Spring"
+    ],
+    "total_projects": 7,
+    "projects": [
+      "CNCF - Microcks: Community-Driven Docs for Deploying Microcks in Cloud Production (2025 Term 1)",
+      "CNCF - Microcks: Expand Microcks Hub Sandbox & Mocking for Key Industry APIs (2025 Term 1)",
+      "CNCF - Microcks: Expanding Microcks community documentation for advanced installations (2025 Term 1)",
+      "CNCF - Microcks: Improve delivery & validation with GitHub Actions CI deployment tests (2025 Term 1)",
+      "CNCF - Microcks: Improving Microcks CLI (2025 Term 1)",
+      "CNCF - Microcks: Streamlining Microcks Deployment on AWS Marketplace (2025 Term 1)",
+      "CNCF - Microcks: Update the Microcks Hub frontend and make it deployable on-premises (2025 Term 1)"
+    ]
+  },
+  "Mining for Maintainers": {
+    "org_title": "Mining for Maintainers",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Linux Kernel: Mining for Maintainers"
+    ]
+  },
+  "NATS": {
+    "org_title": "NATS",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - NATS: End-to-end example of a multiplayer game using NATS in Unity"
+    ]
+  },
+  "Notary": {
+    "org_title": "Notary",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - Notary: Design and implement the new Notary website",
+      "CNCF - Notary: Develop content for Notary documentation and blogs",
+      "CNCF - Notary: HashiCorp Vault plugin for Notary"
+    ]
+  },
+  "ORAS": {
+    "org_title": "ORAS",
+    "terms": [],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - ORAS: Design and implement Artifact Explore web portal",
+      "CNCF - ORAS: Develop .NET SDK for ORAS",
+      "CNCF - ORAS: Develop ORAS Website",
+      "CNCF - ORAS: Refactor the ORAS documentation structure and write new user guides"
+    ]
+  },
+  "Open Mainframe Project": {
+    "org_title": "Open Mainframe Project",
+    "terms": [],
+    "total_projects": 22,
+    "projects": [
+      "Open Mainframe Project - Addressing the COBOL \"Crisis\"",
+      "Open Mainframe Project - Bringing Open Source to Mainframes",
+      "Open Mainframe Project - COBOL Programming Course",
+      "Open Mainframe Project - COBOL Programming Course Hands-on Lab Development",
+      "Open Mainframe Project - Drive Mainframe Modernization with Agentic AI",
+      "Open Mainframe Project - Enhancing Marketing and Communication for Mainframe Open Education",
+      "Open Mainframe Project - Finalize React Front-End",
+      "Open Mainframe Project - Galasa GitHub Actions Build Process",
+      "Open Mainframe Project - Galasa Test Run Web User Interface",
+      "Open Mainframe Project - Give Love to the Bugs List"
+    ]
+  },
+  "Open Mainframe Project 2020 Mentorship": {
+    "org_title": "Open Mainframe Project 2020 Mentorship",
+    "terms": [],
+    "total_projects": 11,
+    "projects": [
+      "Open Mainframe Project 2020 Mentorship - ADE - Add additional log support",
+      "Open Mainframe Project 2020 Mentorship - Enabling IBM Z in MLModelScope",
+      "Open Mainframe Project 2020 Mentorship - Enhance zvm Prometheus exporter",
+      "Open Mainframe Project 2020 Mentorship - Feilong - Ansible Module",
+      "Open Mainframe Project 2020 Mentorship - InZpect",
+      "Open Mainframe Project 2020 Mentorship - Kube CF - Endgame Platform on Z",
+      "Open Mainframe Project 2020 Mentorship - Zowe App Framework - File Transfer Application",
+      "Open Mainframe Project 2020 Mentorship - Zowe App Framework \u2013 App Generator",
+      "Open Mainframe Project 2020 Mentorship - Zowe Desktop Application State Persistence Mechanism",
+      "Open Mainframe Project 2020 Mentorship - Zowe Desktop Documentation Viewer"
+    ]
+  },
+  "Open Mainframe- COBOL Programming Course": {
+    "org_title": "Open Mainframe- COBOL Programming Course",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Open Mainframe- COBOL Programming Course - COBOL Check Integration"
+    ]
+  },
+  "Open@RIT": {
+    "org_title": "Open@RIT",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "Open@RIT - University OSPO Methodologies Research",
+      "Open@RIT - University OSPO Playbook"
+    ]
+  },
+  "OpenBao": {
+    "org_title": "OpenBao",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "OpenBao - Cryptographic Mentorship"
+    ]
+  },
+  "OpenCost": {
+    "org_title": "OpenCost",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 4,
+    "projects": [
+      "CNCF - OpenCost: Develop MCP Server for Agentic AI interaction with OpenCost (2025 Term 3)",
+      "CNCF - OpenCost: Enterprise Ready OpenCost: Integration Testing (2025 Term 2)",
+      "CNCF - OpenCost: OpenCost Data Model 2.0 (2025 Term 3)",
+      "CNCF - OpenCost: OpenCost UI Revamp (2026 Term 1)"
+    ]
+  },
+  "OpenEBS": {
+    "org_title": "OpenEBS",
+    "terms": [],
+    "total_projects": 6,
+    "projects": [
+      "CNCF - OpenEBS:  Grafana Dashboards for monitoring OpenEBS",
+      "CNCF - OpenEBS: A Kubernetes operator to remove stale PVs of failed statefulset replicas",
+      "CNCF - OpenEBS: An easy to use command-line interface (CLI) for OpenEBS",
+      "CNCF - OpenEBS: Default Kyverno policies for OpenEBS",
+      "CNCF - OpenEBS: Enforcing XFS quotas on OpenEBS hostpath Local PV",
+      "CNCF - OpenEBS: Enhance OpenEBS CLI with a sub-command to upgrade Jiva Volumes"
+    ]
+  },
+  "OpenELB": {
+    "org_title": "OpenELB",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - OpenELB: Provide the OpenELB Web UI for managing EIP and IP pool",
+      "CNCF - OpenELB: Support BGP policy in OpenELB"
+    ]
+  },
+  "OpenFunction": {
+    "org_title": "OpenFunction",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - OpenFunction: Support and update the Python Functions Framework"
+    ]
+  },
+  "OpenKruise": {
+    "org_title": "OpenKruise",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 20,
+    "projects": [
+      "CNCF - OpenKruise: Adaptive Sidecar Resources in SidecarSet (2025 Term 3)",
+      "CNCF - OpenKruise: Best practice for Karmada/OCM integration (2025 Term 2)",
+      "CNCF - OpenKruise: Bring progressive delivery to daemon workload",
+      "CNCF - OpenKruise: Build simple Web-UI that can integration with exiting PaaS (2024 Term 1)",
+      "CNCF - OpenKruise: Enhance Robustness and Observability of Kruise-Game (2025 Term 3)",
+      "CNCF - OpenKruise: Enhancement for Kruise-Game Dashboard (2024 Term 2)",
+      "CNCF - OpenKruise: Game operation and maintenance API (2024 Term 3)",
+      "CNCF - OpenKruise: Implement Fuzz testing for OpenKruise (2025 Term 1)",
+      "CNCF - OpenKruise: Integrate Openkruise workload with ArgoCD and Helm",
+      "CNCF - OpenKruise: KruiseGame cloud-hosted version development (2026 Term 1)"
+    ]
+  },
+  "OpenTelemetry": {
+    "org_title": "OpenTelemetry",
+    "terms": [
+      "2024 Spring",
+      "2025 Fall",
+      "2026 Spring"
+    ],
+    "total_projects": 5,
+    "projects": [
+      "CNCF - OpenTelemetry: Developing Guidelines for OTel Survey Analysis and Communication (2025 Term 3)",
+      "CNCF - OpenTelemetry: Help drive OpenTelemetry PHP to Beta",
+      "CNCF - OpenTelemetry: One Logging Bridge per Language (2024 Term 1)",
+      "CNCF - OpenTelemetry: Tooling for detecting impact of behavioral changes in Go lib (2026 Term 1)",
+      "CNCF - OpenTelemetry: Work through OpenTelemetry User Research Documentation and Implement Fixes"
+    ]
+  },
+  "OpenYurt": {
+    "org_title": "OpenYurt",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - OpenYurt: Docker Extension for Simplified Deployment (2025 Term 3)",
+      "CNCF - OpenYurt: Label-driven install/uninstall of YurtHub on edge nodes (2026 Term 1)",
+      "CNCF - OpenYurt: OpenYurt Dashboard Enhancements (2025 Term 2)"
+    ]
+  },
+  "Performance Model of An Example RISC-V Superscalar Processor": {
+    "org_title": "Performance Model of An Example RISC-V Superscalar Processor",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Enhancement to Olympia: Performance Model of An Example RISC-V Superscalar Processor"
+    ]
+  },
+  "PipeCD": {
+    "org_title": "PipeCD",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 6,
+    "projects": [
+      "CNCF - PipeCD: Amazon ECS plugin for Pipedv1 (2026 Term 1)",
+      "CNCF - PipeCD: Community building and social media growth (2026 Term 1)",
+      "CNCF - PipeCD: Multi-cluster Kubernetes plugin for Pipedv1 (2026 Term 1)",
+      "CNCF - PipeCD: OpenTofu deployment plugin (2025 Term 2)",
+      "CNCF - PipeCD: Prepare documentation for PipeCD v1 release (2025 Term 3)",
+      "CNCF - PipeCD: SQL schema management plugin (2025 Term 2)"
+    ]
+  },
+  "Pixie": {
+    "org_title": "Pixie",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Pixie: Add support for new protocols in protocol tracer"
+    ]
+  },
+  "Podman Container Tools": {
+    "org_title": "Podman Container Tools",
+    "terms": [
+      "2025 Fall"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Podman Container Tools: Implement flushing of conntrack entries in Netavark (2025 Term 3)"
+    ]
+  },
+  "Porting Spidermonkey to RISC-V": {
+    "org_title": "Porting Spidermonkey to RISC-V",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "RISC-V Mentorship: Porting Spidermonkey to RISC-V"
+    ]
+  },
+  "Porting V8 to RISC-V R32G": {
+    "org_title": "Porting V8 to RISC-V R32G",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "RISC-V Mentorship: Porting V8 to RISC-V R32G"
+    ]
+  },
+  "Prometheus": {
+    "org_title": "Prometheus",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2026 Spring"
+    ],
+    "total_projects": 12,
+    "projects": [
+      "CNCF - Prometheus: Client_golang CI/CD improvements (2024 Term 1)",
+      "CNCF - Prometheus: Enhance Prometheus Benchmark Suite (2024 Term 3)",
+      "CNCF - Prometheus: Get PrometheusRemoteWriteReceiver in OTel-Collector to Alpha Maturity 2025 Term 1",
+      "CNCF - Prometheus: Improve docs for Prometheus & OpenTelemetry interoperability (2026 Term 1)",
+      "CNCF - Prometheus: Mark Out-of-order ingestion as stable (2024 Term 2)",
+      "CNCF - Prometheus: Prometheus Native Summaries (2025 Term 3)",
+      "CNCF - Prometheus: Prometheus Remote Write 2.0 stability (2025 Term 3)",
+      "CNCF - Prometheus: Prometheus Remote Write Benchmarking Capabilities (2024 Term 2)",
+      "CNCF - Prometheus: Prototyping Prometheus for exploratory use cases (2025 Term 3)",
+      "CNCF - Prometheus: Remote-Write v2 in otel-collector's prometheusremotewriteexporter (2024 Term 3)"
+    ]
+  },
+  "RISC-V as a First-Class Citizen in Kernel CI": {
+    "org_title": "RISC-V as a First-Class Citizen in Kernel CI",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "RISC-V as a First-Class Citizen in Kernel CI - Part II"
+    ]
+  },
+  "Racklet": {
+    "org_title": "Racklet",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Racklet: Open source scale-model of Data Centers using commodity compute like Raspberry Pis"
+    ]
+  },
+  "Refurbishing make coccicheck": {
+    "org_title": "Refurbishing make coccicheck",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Linux kernel: Refurbishing make coccicheck"
+    ]
+  },
+  "SPIFFE/SPIRE": {
+    "org_title": "SPIFFE/SPIRE",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - SPIFFE/SPIRE: Design and implement a health/status subsystem in SPIRE"
+    ]
+  },
+  "Security Researching": {
+    "org_title": "Security Researching",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Alpha-Omega: Security Researching"
+    ]
+  },
+  "Service Mesh Interface": {
+    "org_title": "Service Mesh Interface",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - Service Mesh Interface: Conformance Program",
+      "CNCF - Service Mesh Interface: Conformance Program (extended)"
+    ]
+  },
+  "Service Mesh Performance": {
+    "org_title": "Service Mesh Performance",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer"
+    ],
+    "total_projects": 11,
+    "projects": [
+      "CNCF - Service Mesh Performance: Adaptive Load Control with Nighthawk (2024 Term 1)",
+      "CNCF - Service Mesh Performance: Adaptive Load Controller",
+      "CNCF - Service Mesh Performance: Adaptive Load Controller II",
+      "CNCF - Service Mesh Performance: CNCF Project Performance Test Dashboard (2024 Term 3)",
+      "CNCF - Service Mesh Performance: Convergence of Network and Graph topologies",
+      "CNCF - Service Mesh Performance: Convergence of Network and Graph topologies (2024 Term 2)",
+      "CNCF - Service Mesh Performance: Definition of MeshMark",
+      "CNCF - Service Mesh Performance: Definition of MeshMark (extended)",
+      "CNCF - Service Mesh Performance: Distributed Load Testing with Nighthawk (2024 Term 1)",
+      "CNCF - Service Mesh Performance: IDE Plugin"
+    ]
+  },
+  "Software Discovery Tool": {
+    "org_title": "Software Discovery Tool",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Software Discovery Tool - Add z/OS support"
+    ]
+  },
+  "Software Optimization for RISC-V": {
+    "org_title": "Software Optimization for RISC-V",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Port & Polish: Software Optimization for RISC-V - UNPAID"
+    ]
+  },
+  "Strimzi": {
+    "org_title": "Strimzi",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Strimzi: Proof of Concept of an MQTT to Apache Kafka bridge for producing messages"
+    ]
+  },
+  "Support Hyperledger Fabric 3 in Fablo": {
+    "org_title": "Support Hyperledger Fabric 3 in Fablo",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: Support Hyperledger Fabric 3 in Fablo"
+    ]
+  },
+  "TAG Contributor Strategy": {
+    "org_title": "TAG Contributor Strategy",
+    "terms": [],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - TAG Contributor Strategy: Mentoring Workspaces",
+      "CNCF - TAG Contributor Strategy: Mentoring Workspaces II"
+    ]
+  },
+  "TAG Network": {
+    "org_title": "TAG Network",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer"
+    ],
+    "total_projects": 5,
+    "projects": [
+      "CNCF - TAG Network: CNCF Challenges: Technical Content Creation (2024 Term 3)",
+      "CNCF - TAG Network: Mapping CNCF Landscape one Relationship-at-a-time (2024 Term 2)",
+      "CNCF - TAG Network: Mapping Kubernetes Resources (2024 Term 1)",
+      "CNCF - TAG Network: Relating Standard and Custom Kubernetes Resources (2024 Term 3)",
+      "CNCF - TAG Network: Technical Content Creation CNCF Challenges  (2024 Term 2)"
+    ]
+  },
+  "TAG Network and Observability": {
+    "org_title": "TAG Network and Observability",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - TAG Network and Observability: Kubernetes ontology and subgraph module design"
+    ]
+  },
+  "TUF": {
+    "org_title": "TUF",
+    "terms": [
+      "2024 Summer",
+      "2025 Spring"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - TUF: Documentation assessment and improvements (2024 Term 2)",
+      "CNCF - TUF: Metadata Repository Visualization (2025 Term 1)"
+    ]
+  },
+  "TestGrid": {
+    "org_title": "TestGrid",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - TestGrid: Frontend development inside Lit Component Framework"
+    ]
+  },
+  "Thanos": {
+    "org_title": "Thanos",
+    "terms": [
+      "2024 Fall",
+      "2025 Spring"
+    ],
+    "total_projects": 21,
+    "projects": [
+      "CNCF - Thanos: Add groupcache (and improve) backend for the caching bucket in Thanos Store",
+      "CNCF - Thanos: Add metrics to track the progress for compaction and downsampling",
+      "CNCF - Thanos: Add query observability for new promql engine",
+      "CNCF - Thanos: Add support for hedged requests (2024 Term 3)",
+      "CNCF - Thanos: Add support for new PromQL aggregations (2025 Term 1)",
+      "CNCF - Thanos: Continuation of add query observability for the new engine",
+      "CNCF - Thanos: Descriptive API definitions using OpenAPI and Protobuf",
+      "CNCF - Thanos: Enhanced Block Viewer UI",
+      "CNCF - Thanos: Implement Unified Endpoint Discovery",
+      "CNCF - Thanos: Implement fan-out query observability in Thanos"
+    ]
+  },
+  "Thanos Compactor": {
+    "org_title": "Thanos Compactor",
+    "terms": [
+      "2024 Summer"
+    ],
+    "total_projects": 1,
+    "projects": [
+      "CNCF - Thanos Compactor: Display TODO plan in UI (2024 Term 2)"
+    ]
+  },
+  "TiKV": {
+    "org_title": "TiKV",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - TiKV: Coprocessor plugin",
+      "CNCF - TiKV: Implement Jepsen test for TiKV",
+      "CNCF - TiKV: Implement Node client"
+    ]
+  },
+  "Tremor": {
+    "org_title": "Tremor",
+    "terms": [],
+    "total_projects": 14,
+    "projects": [
+      "CNCF - Tremor: AWS (S3) connectors",
+      "CNCF - Tremor: Add gRPC client and server support to tremor",
+      "CNCF - Tremor: Add plugin support for tremor (PDK)",
+      "CNCF - Tremor: CI and Release process improvements",
+      "CNCF - Tremor: Continuous benchmarking and benchmarking infrastructure",
+      "CNCF - Tremor: Database Connectors",
+      "CNCF - Tremor: Google Cloud Connector",
+      "CNCF - Tremor: Hygenic error handling and validation for pipelines",
+      "CNCF - Tremor: Pluggable logging",
+      "CNCF - Tremor: Property-based tests for tremor-script"
+    ]
+  },
+  "VS Code Debugger Plugin for Hyperledger Fabric Chaincode": {
+    "org_title": "VS Code Debugger Plugin for Hyperledger Fabric Chaincode",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Hyperledger: VS Code Debugger Plugin for Hyperledger Fabric Chaincode"
+    ]
+  },
+  "Veraison": {
+    "org_title": "Veraison",
+    "terms": [],
+    "total_projects": 3,
+    "projects": [
+      "CCC - Veraison: CoRIM Profiles Refresh",
+      "CCC - Veraison: Enhancing CoRIM Support",
+      "CCC - Veraison: Harmonizing Open-Source Verifiers with RATS Standards"
+    ]
+  },
+  "Vitess": {
+    "org_title": "Vitess",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Spring"
+    ],
+    "total_projects": 18,
+    "projects": [
+      "CNCF - Vitess: Add complete parsing support for MySQL constructs",
+      "CNCF - Vitess: Add complete parsing support for MySQL functions",
+      "CNCF - Vitess: Add complete parsing support for Spatial MySQL functions",
+      "CNCF - Vitess: Add complete parsing support for Spatial MySQL functions II",
+      "CNCF - Vitess: Add complete parsing support for Spatial MySQL functions III",
+      "CNCF - Vitess: Add new getting started examples (2024 Term 3)",
+      "CNCF - Vitess: Add support for Upgrade/Downgrade Testing",
+      "CNCF - Vitess: Add support for comparing strings using collations and character-sets",
+      "CNCF - Vitess: Add testing framework for Django to ensure compatibility with Vitess",
+      "CNCF - Vitess: Community building and engagement (2024 Term 2)"
+    ]
+  },
+  "Volcano": {
+    "org_title": "Volcano",
+    "terms": [
+      "2024 Spring",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 28,
+    "projects": [
+      "CNCF - Volcano: Add Volcano to Headlamp: Job & Queue Management UI (2026 Term 1)",
+      "CNCF - Volcano: Add user guidance for jobflow",
+      "CNCF - Volcano: AgentCube: Establish authentication and authorization (2026 Term 1)",
+      "CNCF - Volcano: Avoid hot node in dynamic scheduling based on real workload",
+      "CNCF - Volcano: Build a new elastic resource quota mechinism in Volcano",
+      "CNCF - Volcano: Coordinate descheduler and Volcano to support resource defragmentation (2025 Term 1)",
+      "CNCF - Volcano: E2E test suite for Volcano agent scheduling (2026 Term 1)",
+      "CNCF - Volcano: E2E test suite for Volcano-global (2026 Term 1)",
+      "CNCF - Volcano: Enhance JobFlow Functionality (2025 Term 2)",
+      "CNCF - Volcano: Enhance Volcano Dashboard UX and Functionality (2025 Term 2)"
+    ]
+  },
+  "WasmEdge": {
+    "org_title": "WasmEdge",
+    "terms": [
+      "2024 Fall",
+      "2024 Spring",
+      "2024 Summer",
+      "2025 Fall",
+      "2025 Spring",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 55,
+    "projects": [
+      "CNCF - WasmEdge: A Rust library crate for mediapipe models for WasmEdge NN",
+      "CNCF - WasmEdge: A stream log processing framework for WasmEdge",
+      "CNCF - WasmEdge: Add matrix operations for OpenCVMini-Wasm-Plugin",
+      "CNCF - WasmEdge: Create a Japanese translation agent for CNCF videos (2025 Term 1)",
+      "CNCF - WasmEdge: Create a Rust crate for YOLO model",
+      "CNCF - WasmEdge: Create a Tokio-like async runtime in WasmEdge",
+      "CNCF - WasmEdge: Create a Wasm-based LLM app for financial analysts (2024 Term 3)",
+      "CNCF - WasmEdge: Create a ffmpeg plugin",
+      "CNCF - WasmEdge: Create a search-enabled API server for local LLMs (2024 Term 2)",
+      "CNCF - WasmEdge: Create an LLM app with deep understanding of a GitHub repo (2024 Term 3)"
+    ]
+  },
+  "Web3j": {
+    "org_title": "Web3j",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "LFDT - Web3j: Enhancing JVM Android Support with Kotlin Wrappers for Solidity Smart Contracts"
+    ]
+  },
+  "White Paper": {
+    "org_title": "White Paper",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Open Mainframe Project - White Paper:  Guide to AI-based Mainframe Modernization Application"
+    ]
+  },
+  "ZOROW": {
+    "org_title": "ZOROW",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "ZOROW - BYO z/OSMF Workflow"
+    ]
+  },
+  "Zowe": {
+    "org_title": "Zowe",
+    "terms": [],
+    "total_projects": 1,
+    "projects": [
+      "Zowe - Metrics Dashboard for ML services"
+    ]
+  },
+  "etcd": {
+    "org_title": "etcd",
+    "terms": [
+      "2026 Spring"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - etcd: Contribute to etcd Self-Assessment (2026 Term 1)",
+      "CNCF - etcd: Etcd.io Docs/SEO Improvement Plan Continuation"
+    ]
+  },
+  "in-toto": {
+    "org_title": "in-toto",
+    "terms": [
+      "2024 Summer"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - in-toto: Add GUAC support",
+      "CNCF - in-toto: Documentation Boost! (2024 Term 2)",
+      "CNCF - in-toto: Sigstore support for in-toto-jenkins (2024 Term 2)"
+    ]
+  },
+  "kgateway": {
+    "org_title": "kgateway",
+    "terms": [
+      "2025 Fall",
+      "2026 Spring"
+    ],
+    "total_projects": 5,
+    "projects": [
+      "CNCF - kgateway: Add Chaos Engineering / fault injection support (2026 Term 1)",
+      "CNCF - kgateway: Ecosystem integrations & tutorials for AI Gateway (2026 Term 1)",
+      "CNCF - kgateway: Improve Ecosystem Integrations Documentation (2025 Term 3)",
+      "CNCF - kgateway: Modernize and improve end-to-end testing (2026 Term 1)",
+      "CNCF - kgateway: Observability Improvements for agentgateway (2025 Term 3)"
+    ]
+  },
+  "krkn - Chaos": {
+    "org_title": "krkn - Chaos",
+    "terms": [
+      "2026 Spring"
+    ],
+    "total_projects": 2,
+    "projects": [
+      "CNCF - krkn - Chaos: Krkn-AI Result Analysis with Visualization and Insights (2026 Term 1)",
+      "CNCF - krkn - Chaos: Natural language chaos scenario discovery in krknctl (2026 Term 1)"
+    ]
+  },
+  "kube-burner": {
+    "org_title": "kube-burner",
+    "terms": [
+      "2025 Fall",
+      "2025 Summer",
+      "2026 Spring"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - kube-burner: Enhancements around Kubernetes performance testing (2026 Term 1)",
+      "CNCF - kube-burner: Enhancements around k8s performance testing (2025 Term 2)",
+      "CNCF - kube-burner: Enhancements for Kubernetes Performance Testing (2025 Term 3)"
+    ]
+  },
+  "urunc": {
+    "org_title": "urunc",
+    "terms": [
+      "2026 Spring"
+    ],
+    "total_projects": 3,
+    "projects": [
+      "CNCF - urunc: Dashboard and notification system for CI testing (2026 Term 1)",
+      "CNCF - urunc: Investigate missing custom OCI annotations in urunc containers (2026 Term 1)",
+      "CNCF - urunc: Optimize rootfs handling with block-based snapshotters (2026 Term 1)"
+    ]
+  }
+}
